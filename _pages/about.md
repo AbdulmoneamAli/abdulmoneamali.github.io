@@ -31,6 +31,6 @@ My broader research interests include federated and distributed learning, optimi
 
 I received the **Outstanding Graduate Research Assistant Award** from UNC Charlotte and the **Bharatkumar S. Joshi Scholarship**.
 
-
+[Google Scholar](https://scholar.google.com/citations?user=2XU2DfcAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/abdulmoneam-ali-02467725/)
 
 
