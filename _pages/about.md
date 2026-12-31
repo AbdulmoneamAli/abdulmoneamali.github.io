@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Candidate in Electrical and Computer Engineering, UNC Charlotte
+subtitle: Federated Learning and AI for Wireless Communications
 
 profile:
   align: right
