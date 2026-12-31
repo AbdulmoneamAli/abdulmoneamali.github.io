@@ -23,7 +23,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a Ph.D. candidate in Electrical and Computer Engineering at the University of North Carolina at Charlotte, advised by Prof. Ahmed Arafa. My research focuses on **trustworthy and personalized federated learning**, with emphasis on spectral data geometry, noisy-label robustness, distributed optimization, and system-aware learning.
+I earned my Ph.D. in Electrical and Computer Engineering from the University of North Carolina at Charlotte in December 2026, under the supervision of by Prof. Ahmed Arafa. My Ph.D. work focuses on **trustworthy and personalized federated learning**, with emphasis on spectral data geometry, noisy-label robustness, distributed optimization, and system-aware learning.
 
 A central theme of my work is using the **geometry of decentralized data** to extract useful structure when supervision or training dynamics are unreliable. I develop methods for discovering client collaboration structures, identifying unreliable clients and corrupted labels, and designing robust personalized learning algorithms while preserving data locality. I also study the theoretical foundations of eigenspace-based clustering and the impact of communication and computation constraints on hierarchical federated learning.
 
@@ -34,7 +34,7 @@ I received the **Outstanding Graduate Research Assistant Award** from UNC Charlo
 <h2 class="education-heading">Education</h2>
 
 **Ph.D. Candidate in Electrical and Computer Engineering**  
-University of North Carolina at Charlotte — Expected Dec. 2026  
+University of North Carolina at Charlotte — December 2026  
 
 **M.Sc. in General Mathematics**  
 University of North Carolina at Charlotte — May 2025
