@@ -31,18 +31,6 @@ My broader research interests include federated and distributed learning, optimi
 
 I received the **Outstanding Graduate Research Assistant Award** from UNC Charlotte and the **Bharatkumar S. Joshi Scholarship**.
 
-<h2 class="education-heading">Education</h2>
 
-**Ph.D. in Electrical and Computer Engineering**  
-University of North Carolina at Charlotte — December 2026  
-
-**M.Sc. in General Mathematics**  
-University of North Carolina at Charlotte — May 2025
-
-**M.Sc. in Communication and Information Technology**  
-Nile University, Egypt — Feb. 2021  
-
-**B.Sc. in Electrical Engineering (Electronics & Communications)**  
-Zagazig University, Egypt — May 2012  
 
 
