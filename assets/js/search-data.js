@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-education",
+          title: "education",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/education/";
+          },
         },{id: "nav-coursework-amp-teaching",
           title: "coursework &amp; teaching",
           description: "Selected coursework, specialized training, and teaching experience.",
